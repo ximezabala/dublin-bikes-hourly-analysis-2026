@@ -1,0 +1,9 @@
+# Large original downloads
+Raw_Data/
+
+# Temporary Jupyter and Python files
+.ipynb_checkpoints/
+__pycache__/
+
+# Local working copy (the CSVs have the same data)
+Processed_Data/*.parquet
