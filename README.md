@@ -78,7 +78,6 @@ Same 8 columns, in the same order, as the 2024 and 2025 files.
 | `total_capacity` | Total docks of the stations that reported |
 | `stations_reporting` | Stations with at least one report in the hour |
 | `stations_renting` | Stations that were renting (sum of each station's share of reports) |
-| `rentals_est` / `returns_est` | Estimated bikes taken / returned in the hour (not used by the team) |
 | `snapshots` | Five-minute snapshots in the hour (12 = full) |
 | `is_complete` | True if at least 102 stations reported in the hour |
 | `temperature_c`, `rain_mm`, `humidity_pct`, `wind_knots`, `sunshine_h` | Dublin Airport weather |
